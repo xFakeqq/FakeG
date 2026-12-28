@@ -1,6 +1,6 @@
 {
-  "kill_switch": false,
-  "min_version": 0,
+  "kill_switch": true,
+  "min_version": 2.11,
   "blocked": [],
   "strict": true,
   "msg": "Aplikasi tidak dapat digunakan. Silakan update ke versi terbaru."
