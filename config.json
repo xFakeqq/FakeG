@@ -1,7 +1,7 @@
 {
-  "kill_switch": true,
+  "kill_switch": false,
   "min_version": 0,
   "blocked": [],
   "strict": true,
-  "msg": "Aplikasi dinonaktifkan lewat GitHub."
+  "msg": "Aplikasi dinonaktifkan sementara."
 }
