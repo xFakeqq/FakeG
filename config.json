@@ -1,7 +1,1 @@
-{
-  "kill_switch": true,
-  "min_version": 0,
-  "blocked": [],
-  "strict": true,
-  "msg": "Aplikasi sedang dalam perbaikan."
-}
+{"kill_switch":false,"min_version":0,"strict":true,"msg":"ok"}
