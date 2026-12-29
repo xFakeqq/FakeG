@@ -1,7 +1,7 @@
 {
   "kill_switch": false,
-  "min_version": 0,
-  "blocked": [],
+  "min_version": 211,
+  "blocked": [210],
   "strict": true,
   "msg": "Aplikasi dinonaktifkan sementara."
 }
