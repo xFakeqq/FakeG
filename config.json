@@ -1,5 +1,5 @@
 {
-  "kill_switch": false,
+  "kill_switch": true,
   "min_version": 0,
   "blocked": [],
   "strict": true,
