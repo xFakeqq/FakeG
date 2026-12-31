@@ -1,7 +1,7 @@
 {
-  "kill_switch": false,
+  "kill_switch": true,
   "min_version": 0,
   "blocked": [],
   "strict": true,
-  "msg": "aplikasi dinonaktifkan sementara."
+  "msg": "aplikasi dimatikan sementara pemberitahuan akan di infokan di discord Not404"
 }
