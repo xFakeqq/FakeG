@@ -1,7 +1,7 @@
 {
-  "kill_switch": false,
+  "kill_switch": true,
   "min_version": 0,
-  "blocked": [300],
+  "blocked": [],
   "strict": true,
-  "msg": "Versi aplikasi ini sudah tidak didukung. Silakan update ke versi terbaru."
+  "msg": "aplikasi dimatikan sementara pemberitahuan akan di infokan di discord Not404"
 }
